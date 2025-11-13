@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import loginImage from "../assets/laptop.png";
@@ -49,6 +49,7 @@ export default function SignupPage() {
       setLoading(false);
     }
   };
+
 
   return (
     <div className="flex flex-col min-h-screen">
